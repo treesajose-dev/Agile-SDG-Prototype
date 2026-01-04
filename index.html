@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MoodCanvas - Track your emotional wellness journey with calm, supportive mood tracking">
+  <title>MoodCanvas - Mental Wellness Tracking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">MoodCanvas</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        <li><a href="history.html" class="nav-link">History</a></li>
+        <li><a href="trends.html" class="nav-link">Trends</a></li>
+        <li><a href="admin.html" class="nav-link">Admin</a></li>
+        <li><a href="index.html" class="nav-link">Logout</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="section" style="background: var(--gradient-primary); min-height: 60vh; display: flex; align-items: center;">
+    <div class="container text-center">
+      <h1 class="fade-in" style="color: white; margin-bottom: var(--space-md);">
+        Welcome to Your Emotional Wellness Journey
+      </h1>
+      <p class="fade-in" style="color: white; font-size: var(--font-size-xl); max-width: 700px; margin: 0 auto var(--space-xl); opacity: 0.95;">
+        A calm, supportive space to express your emotions, track your feelings, and understand your emotional patterns over time.
+      </p>
+      <div class="flex flex-center gap-md" style="margin-top: var(--space-xl);">
+        <a href="login.html" class="btn btn-large" style="background: white; color: var(--color-primary);">Login</a>
+        <a href="register.html" class="btn btn-large btn-outline" style="border-color: white; color: white;">Register</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Introduction Section -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-xl">
+        <h2 class="mb-md">Understanding Your Emotions</h2>
+        <p style="max-width: 800px; margin: 0 auto; font-size: var(--font-size-lg); color: var(--text-secondary);">
+          MoodCanvas helps you visualize your emotional journey in a gentle, non-judgmental way. 
+          Express yourself freely, track patterns, and gain insights into your emotional wellness.
+        </p>
+      </div>
+
+      <div class="grid-3 gap-lg mt-xl">
+        <div class="card text-center">
+          <div style="font-size: 3rem; margin-bottom: var(--space-md);">✍️</div>
+          <h3 class="mb-sm">Express Yourself</h3>
+          <p>Write as much or as little as you'd like. There's no pressure—just honest expression.</p>
+        </div>
+
+        <div class="card text-center">
+          <div style="font-size: 3rem; margin-bottom: var(--space-md);">🎨</div>
+          <h3 class="mb-sm">Choose Your Mood</h3>
+          <p>Select from color-coded moods that resonate with how you're feeling today.</p>
+        </div>
+
+        <div class="card text-center">
+          <div style="font-size: 3rem; margin-bottom: var(--space-md);">📊</div>
+          <h3 class="mb-sm">See Patterns</h3>
+          <p>Visualize your emotional trends over time with beautiful, calming charts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Motivational Quotes Section -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <h2 class="text-center mb-xl">Words of Encouragement</h2>
+      
+      <div class="grid-2 gap-lg">
+        <div class="card card-gradient">
+          <p style="font-size: var(--font-size-lg); font-style: italic; margin-bottom: var(--space-md);">
+            "Your feelings are valid. Every emotion you experience is a part of your unique journey."
+          </p>
+          <p style="font-size: var(--font-size-sm); opacity: 0.9;">— Self-compassion reminder</p>
+        </div>
+
+        <div class="card" style="background: var(--gradient-secondary);">
+          <p style="font-size: var(--font-size-lg); font-style: italic; margin-bottom: var(--space-md);">
+            "It's okay to not be okay. Acknowledging your feelings is the first step to understanding them."
+          </p>
+          <p style="font-size: var(--font-size-sm); color: var(--text-muted);">— Gentle reminder</p>
+        </div>
+
+        <div class="card" style="background: var(--gradient-warm);">
+          <p style="font-size: var(--font-size-lg); font-style: italic; margin-bottom: var(--space-md);">
+            "Small steps forward are still progress. Be patient and kind with yourself."
+          </p>
+          <p style="font-size: var(--font-size-sm); color: var(--text-muted);">— Daily affirmation</p>
+        </div>
+
+        <div class="card" style="background: var(--gradient-calm);">
+          <p style="font-size: var(--font-size-lg); font-style: italic; margin-bottom: var(--space-md);">
+            "You are worthy of care, compassion, and understanding—especially from yourself."
+          </p>
+          <p style="font-size: var(--font-size-sm); color: var(--text-muted);">— Self-love note</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="section">
+    <div class="container text-center">
+      <div class="card" style="max-width: 600px; margin: 0 auto; background: var(--gradient-primary);">
+        <h2 style="color: white; margin-bottom: var(--space-md);">Ready to Begin?</h2>
+        <p style="color: white; font-size: var(--font-size-lg); margin-bottom: var(--space-lg); opacity: 0.95;">
+          Start your emotional wellness journey today. It takes just a moment to create your account.
+        </p>
+        <a href="register.html" class="btn btn-large" style="background: white; color: var(--color-primary);">
+          Get Started Free
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background: var(--bg-secondary); padding: var(--space-xl) 0; margin-top: var(--space-2xl);">
+    <div class="container text-center">
+      <p style="color: var(--text-muted); margin-bottom: var(--space-sm);">
+        <strong>Important:</strong> MoodCanvas is a wellness tracking tool and does not provide medical diagnosis or treatment.
+      </p>
+      <p style="color: var(--text-muted); font-size: var(--font-size-sm);">
+        If you're experiencing a mental health crisis, please contact a healthcare professional or crisis helpline.
+      </p>
+      <p style="margin-top: var(--space-lg); color: var(--text-light); font-size: var(--font-size-sm);">
+        © 2026 MoodCanvas. Made with care for your emotional wellness.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your emotional history - MoodCanvas">
+    <title>History - MoodCanvas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">MoodCanvas</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="history.html" class="nav-link active">History</a></li>
+                <li><a href="trends.html" class="nav-link">Trends</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+                <li><a href="index.html" class="nav-link">Logout</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section" style="background: var(--gradient-warm); padding: var(--space-xl) 0;">
+        <div class="container">
+            <h1 style="color: var(--text-primary); margin-bottom: var(--space-sm);">Your Emotional History</h1>
+            <p style="color: var(--text-secondary); font-size: var(--font-size-lg);">
+                A complete record of your emotional wellness journey
+            </p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="section">
+        <div class="container">
+            <div class="card">
+                <h3 class="mb-md">Filter Entries</h3>
+                <div class="grid-3 gap-md">
+                    <div class="form-group">
+                        <label class="form-label">Time Period</label>
+                        <select class="form-select">
+                            <option>All Time</option>
+                            <option>This Week</option>
+                            <option>This Month</option>
+                            <option>This Year</option>
+                            <option>Custom Range</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Mood Filter</label>
+                        <select class="form-select">
+                            <option>All Moods</option>
+                            <option>Extremely Happy</option>
+                            <option>Happy</option>
+                            <option>Calm</option>
+                            <option>Neutral</option>
+                            <option>Tired</option>
+                            <option>Sad</option>
+                            <option>Extremely Sad</option>
+                            <option>Depressed</option>
+                            <option>Stressed / Anxious</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Sort By</label>
+                        <select class="form-select">
+                            <option>Newest First</option>
+                            <option>Oldest First</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Timeline -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="mb-lg">All Entries</h2>
+
+            <div class="timeline">
+                <!-- Entry 1 -->
+                <div class="timeline-item" style="border-left-color: var(--mood-extremely-happy);">
+                    <span class="timeline-date">Jan 4, 2026<br>8:30 PM</span>
+                    <div class="timeline-mood" style="background: var(--mood-extremely-happy);"></div>
+                    <div class="timeline-content">
+                        <div
+                            style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+                            <span style="font-weight: 600; color: var(--text-primary);">Extremely Happy</span>
+                        </div>
+                        <p class="timeline-text">
+                            Had a wonderful day! Spent quality time with family and felt really grateful for the little
+                            moments.
+                            We went for a walk in the park, had dinner together, and shared stories. These simple
+                            moments mean
+                            so much to me. Feeling blessed and content.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Entry 2 -->
+                <div class="timeline-item" style="border-left-color: var(--mood-happy);">
+                    <span class="timeline-date">Jan 3, 2026<br>7:15 PM</span>
+                    <div class="timeline-mood" style="background: var(--mood-happy);"></div>
+                    <div class="timeline-content">
+                        <div
+                            style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+                            <span style="font-weight: 600; color: var(--text-primary);">Happy</span>
+                        </div>
+                        <p class="timeline-text">
+                            Productive work session today. Feeling accomplished and energized. Completed all my tasks
+                            and even
+                            had time for a creative project I've been putting off. The sense of achievement is
+                            wonderful.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Entry 3 -->
+                <div class="timeline-item" style="border-left-color: var(--mood-tired);">
+                    <span class="timeline-date">Jan 2, 2026<br>9:00 PM</span>
+                    <div class="timeline-mood" style="background: var(--mood-tired);"></div>
+                    <div class="timeline-content">
+                        <div
+                            style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+                            <span style="font-weight: 600; color: var(--text-primary);">Tired</span>
+                        </div>
+                        <p class="timeline-text">
+                            A bit tired today. Need to focus on rest and self-care this evening. Long day at work and
+                            didn't
+                            sleep well last night. Going to bed early tonight and taking it easy tomorrow.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Entry 4 -->
+                <div class="timeline-item" style="border-left-color: var(--mood-calm);">
+                    <span class="timeline-date">Jan 1, 2026<br>11:30 PM</span>
+                    <div class="timeline-mood" style="background: var(--mood-calm);"></div>
+                    <div class="timeline-content">
+                        <div
+                            style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+                            <span style="font-weight: 600; color: var(--text-primary);">Calm</span>
+                        </div>
+                        <p class="timeline-text">
+                            New year, new beginnings. Feeling peaceful and hopeful about what's ahead. Spent time
+                            reflecting
+                            on 2025 and setting gentle intentions for 2026. No pressure, just hope.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Entry 5 -->
+                <div class="timeline-item" style="border-left-color: var(--mood-neutral);">
+                    <span class="timeline-date">Dec 31, 2025<br>6:45 PM</span>
+                    <div class="timeline-mood" style="background: var(--mood-neutral);"></div>
+                    <div class="timeline-content">
+                        <div
+                            style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+                            <span style="font-weight: 600; color: var(--text-primary);">Neutral</span>
+                        </div>
+                        <p class="timeline-text">
+                            Reflecting on the year. Mixed emotions but overall feeling okay. Some things went well,
+                            others
+                            didn't go as planned. That's life, and I'm learning to accept it.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Entry 6 -->
+                <div class="timeline-item" style="border-left-color: var(--mood-stressed);">
+                    <span class="timeline-date">Dec 30, 2025<br>10:00 PM</span>
+                    <div class="timeline-mood" style="background: var(--mood-stressed);"></div>
+                    <div class="timeline-content">
+                        <div
+                            style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+                            <span style="font-weight: 600; color: var(--text-primary);">Stressed / Anxious</span>
+                        </div>
+                        <p class="timeline-text">
+                            Feeling a bit overwhelmed with year-end tasks and deadlines. Taking deep breaths and
+                            reminding
+                            myself that it's okay to ask for help. One step at a time.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Entry 7 -->
+                <div class="timeline-item" style="border-left-color: var(--mood-calm);">
+                    <span class="timeline-date">Dec 29, 2025<br>8:20 PM</span>
+                    <div class="timeline-mood" style="background: var(--mood-calm);"></div>
+                    <div class="timeline-content">
+                        <div
+                            style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+                            <span style="font-weight: 600; color: var(--text-primary);">Calm</span>
+                        </div>
+                        <p class="timeline-text">
+                            Quiet Sunday. Read a book, had tea, and just relaxed. Sometimes the best days are the simple
+                            ones.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Entry 8 -->
+                <div class="timeline-item" style="border-left-color: var(--mood-happy);">
+                    <span class="timeline-date">Dec 28, 2025<br>7:00 PM</span>
+                    <div class="timeline-mood" style="background: var(--mood-happy);"></div>
+                    <div class="timeline-content">
+                        <div
+                            style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+                            <span style="font-weight: 600; color: var(--text-primary);">Happy</span>
+                        </div>
+                        <p class="timeline-text">
+                            Great weekend with friends. Lots of laughter and good conversations. Grateful for the people
+                            in my life.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More -->
+            <div class="text-center mt-lg">
+                <button class="btn btn-outline">Load More Entries</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Summary -->
+    <section class="section">
+        <div class="container">
+            <div class="card" style="background: var(--gradient-calm);">
+                <h3 class="mb-md">Your Journey So Far</h3>
+                <div class="grid-4 gap-md">
+                    <div class="text-center">
+                        <div style="font-size: var(--font-size-3xl); font-weight: 700; color: var(--color-primary);">8
+                        </div>
+                        <div style="color: var(--text-muted); font-size: var(--font-size-sm);">Total Entries</div>
+                    </div>
+                    <div class="text-center">
+                        <div style="font-size: var(--font-size-3xl); font-weight: 700; color: var(--color-primary);">7
+                        </div>
+                        <div style="color: var(--text-muted); font-size: var(--font-size-sm);">Days Tracked</div>
+                    </div>
+                    <div class="text-center">
+                        <div style="font-size: var(--font-size-3xl); font-weight: 700; color: var(--color-primary);">62%
+                        </div>
+                        <div style="color: var(--text-muted); font-size: var(--font-size-sm);">Positive Moods</div>
+                    </div>
+                    <div class="text-center">
+                        <div style="font-size: var(--font-size-3xl); font-weight: 700; color: var(--color-primary);">
+                            Calm</div>
+                        <div style="color: var(--text-muted); font-size: var(--font-size-sm);">Most Common</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

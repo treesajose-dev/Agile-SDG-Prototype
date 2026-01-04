@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Express your emotions - MoodCanvas daily check-in">
+    <title>Emotion Entry - MoodCanvas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">MoodCanvas</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="history.html" class="nav-link">History</a></li>
+                <li><a href="trends.html" class="nav-link">Trends</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+                <li><a href="index.html" class="nav-link">Logout</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Emotion Entry Section -->
+    <section class="section">
+        <div class="container" style="max-width: 900px;">
+            <div class="card fade-in">
+                <!-- Header -->
+                <div class="text-center mb-lg">
+                    <h1 class="mb-sm">How Are You Feeling Today?</h1>
+                    <p style="color: var(--text-muted); font-size: var(--font-size-lg);">
+                        Take a moment to check in with yourself. There's no right or wrong answer.
+                    </p>
+                </div>
+
+                <!-- Current Date -->
+                <div class="form-group">
+                    <label class="form-label">Today's Date</label>
+                    <input type="text" class="form-input" value="Saturday, January 4, 2026" readonly
+                        style="background: var(--bg-secondary); cursor: not-allowed;">
+                </div>
+
+                <!-- Text Entry -->
+                <div class="form-group">
+                    <label for="feelings" class="form-label">Share Your Thoughts</label>
+                    <textarea id="feelings" class="form-textarea" placeholder="How are you feeling today?"
+                        style="min-height: 180px;"></textarea>
+                    <span class="form-helper">You don't have to write much. Even a few words are enough.</span>
+                </div>
+
+                <!-- Mood Selection -->
+                <div class="form-group mt-xl">
+                    <label class="form-label" style="font-size: var(--font-size-lg); margin-bottom: var(--space-md);">
+                        Select Your Mood
+                    </label>
+                    <p class="form-helper" style="margin-bottom: var(--space-lg);">
+                        Hover over or tap a color to see the mood name. Choose the one that feels right.
+                    </p>
+
+                    <div class="mood-selector">
+                        <!-- Extremely Happy -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="extremely-happy" class="mood-input">
+                            <div class="mood-circle" data-mood="extremely-happy"></div>
+                            <span class="mood-label">Extremely Happy</span>
+                        </label>
+
+                        <!-- Happy -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="happy" class="mood-input">
+                            <div class="mood-circle" data-mood="happy"></div>
+                            <span class="mood-label">Happy</span>
+                        </label>
+
+                        <!-- Calm -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="calm" class="mood-input">
+                            <div class="mood-circle" data-mood="calm"></div>
+                            <span class="mood-label">Calm</span>
+                        </label>
+
+                        <!-- Neutral -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="neutral" class="mood-input">
+                            <div class="mood-circle" data-mood="neutral"></div>
+                            <span class="mood-label">Neutral</span>
+                        </label>
+
+                        <!-- Tired -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="tired" class="mood-input">
+                            <div class="mood-circle" data-mood="tired"></div>
+                            <span class="mood-label">Tired</span>
+                        </label>
+
+                        <!-- Sad -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="sad" class="mood-input">
+                            <div class="mood-circle" data-mood="sad"></div>
+                            <span class="mood-label">Sad</span>
+                        </label>
+
+                        <!-- Extremely Sad -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="extremely-sad" class="mood-input">
+                            <div class="mood-circle" data-mood="extremely-sad"></div>
+                            <span class="mood-label">Extremely Sad</span>
+                        </label>
+
+                        <!-- Depressed -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="depressed" class="mood-input">
+                            <div class="mood-circle" data-mood="depressed"></div>
+                            <span class="mood-label">Depressed</span>
+                        </label>
+
+                        <!-- Stressed/Anxious -->
+                        <label class="mood-option">
+                            <input type="radio" name="mood" value="stressed" class="mood-input">
+                            <div class="mood-circle" data-mood="stressed"></div>
+                            <span class="mood-label">Stressed / Anxious</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="mt-xl">
+                    <button type="submit" class="btn btn-primary btn-large btn-block">
+                        Save My Mood
+                    </button>
+                </div>
+
+                <!-- Supportive Message -->
+                <div class="text-center mt-lg"
+                    style="padding: var(--space-md); background: var(--bg-secondary); border-radius: var(--radius-md);">
+                    <p style="color: var(--text-secondary); font-style: italic;">
+                        "Thank you for taking time to check in with yourself. Your feelings matter."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

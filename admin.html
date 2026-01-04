@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin dashboard - MoodCanvas">
+    <title>Admin - MoodCanvas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">MoodCanvas</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="history.html" class="nav-link">History</a></li>
+                <li><a href="trends.html" class="nav-link">Trends</a></li>
+                <li><a href="admin.html" class="nav-link active">Admin</a></li>
+                <li><a href="index.html" class="nav-link">Logout</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section" style="background: var(--gradient-primary); padding: var(--space-xl) 0;">
+        <div class="container">
+            <h1 style="color: white; margin-bottom: var(--space-sm);">Admin Dashboard</h1>
+            <p style="color: white; opacity: 0.95; font-size: var(--font-size-lg);">
+                System overview and management
+            </p>
+        </div>
+    </section>
+
+    <!-- System Stats -->
+    <section class="section">
+        <div class="container">
+            <h2 class="mb-lg">System Statistics</h2>
+
+            <div class="dashboard-grid">
+                <div class="card">
+                    <div
+                        style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+                        <div style="font-size: 3rem;">👥</div>
+                        <div>
+                            <div
+                                style="font-size: var(--font-size-3xl); font-weight: 700; color: var(--color-primary);">
+                                1,247</div>
+                            <div style="color: var(--text-muted);">Total Users</div>
+                        </div>
+                    </div>
+                    <div style="font-size: var(--font-size-sm); color: var(--text-secondary);">
+                        <span style="color: #10B981; font-weight: 600;">↑ 12%</span> from last month
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div
+                        style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+                        <div style="font-size: 3rem;">📝</div>
+                        <div>
+                            <div
+                                style="font-size: var(--font-size-3xl); font-weight: 700; color: var(--color-primary);">
+                                8,934</div>
+                            <div style="color: var(--text-muted);">Total Entries</div>
+                        </div>
+                    </div>
+                    <div style="font-size: var(--font-size-sm); color: var(--text-secondary);">
+                        <span style="color: #10B981; font-weight: 600;">↑ 18%</span> from last month
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div
+                        style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+                        <div style="font-size: 3rem;">✅</div>
+                        <div>
+                            <div
+                                style="font-size: var(--font-size-3xl); font-weight: 700; color: var(--color-primary);">
+                                892</div>
+                            <div style="color: var(--text-muted);">Active Today</div>
+                        </div>
+                    </div>
+                    <div style="font-size: var(--font-size-sm); color: var(--text-secondary);">
+                        <span style="color: #10B981; font-weight: 600;">↑ 5%</span> from yesterday
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Management -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="mb-lg">User Management</h2>
+
+            <div class="card">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-lg);">
+                    <h3>Recent Users</h3>
+                    <button class="btn btn-primary">Add New User</button>
+                </div>
+
+                <!-- User Table -->
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="background: var(--bg-secondary); text-align: left;">
+                                <th style="padding: var(--space-sm); font-weight: 600;">Name</th>
+                                <th style="padding: var(--space-sm); font-weight: 600;">Email</th>
+                                <th style="padding: var(--space-sm); font-weight: 600;">Entries</th>
+                                <th style="padding: var(--space-sm); font-weight: 600;">Last Active</th>
+                                <th style="padding: var(--space-sm); font-weight: 600;">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--bg-secondary);">
+                                <td style="padding: var(--space-sm);">Sarah Johnson</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">sarah.j@email.com</td>
+                                <td style="padding: var(--space-sm);">47</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">2 hours ago</td>
+                                <td style="padding: var(--space-sm);">
+                                    <span
+                                        style="background: #D1FAE5; color: #065F46; padding: 4px 12px; border-radius: 12px; font-size: var(--font-size-xs); font-weight: 600;">Active</span>
+                                </td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--bg-secondary);">
+                                <td style="padding: var(--space-sm);">Michael Chen</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">m.chen@email.com</td>
+                                <td style="padding: var(--space-sm);">32</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">5 hours ago</td>
+                                <td style="padding: var(--space-sm);">
+                                    <span
+                                        style="background: #D1FAE5; color: #065F46; padding: 4px 12px; border-radius: 12px; font-size: var(--font-size-xs); font-weight: 600;">Active</span>
+                                </td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--bg-secondary);">
+                                <td style="padding: var(--space-sm);">Emma Williams</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">emma.w@email.com</td>
+                                <td style="padding: var(--space-sm);">28</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">1 day ago</td>
+                                <td style="padding: var(--space-sm);">
+                                    <span
+                                        style="background: #D1FAE5; color: #065F46; padding: 4px 12px; border-radius: 12px; font-size: var(--font-size-xs); font-weight: 600;">Active</span>
+                                </td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--bg-secondary);">
+                                <td style="padding: var(--space-sm);">James Brown</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">j.brown@email.com</td>
+                                <td style="padding: var(--space-sm);">15</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">3 days ago</td>
+                                <td style="padding: var(--space-sm);">
+                                    <span
+                                        style="background: #FEF3C7; color: #92400E; padding: 4px 12px; border-radius: 12px; font-size: var(--font-size-xs); font-weight: 600;">Inactive</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: var(--space-sm);">Olivia Martinez</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">olivia.m@email.com</td>
+                                <td style="padding: var(--space-sm);">63</td>
+                                <td style="padding: var(--space-sm); color: var(--text-muted);">30 minutes ago</td>
+                                <td style="padding: var(--space-sm);">
+                                    <span
+                                        style="background: #D1FAE5; color: #065F46; padding: 4px 12px; border-radius: 12px; font-size: var(--font-size-xs); font-weight: 600;">Active</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Health -->
+    <section class="section">
+        <div class="container">
+            <h2 class="mb-lg">System Health</h2>
+
+            <div class="grid-2 gap-lg">
+                <div class="card">
+                    <h3 class="mb-md">Performance Metrics</h3>
+                    <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+                        <div>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: var(--space-xs);">
+                                <span>Server Uptime</span>
+                                <span style="font-weight: 600; color: #10B981;">99.9%</span>
+                            </div>
+                            <div
+                                style="height: 8px; background: var(--bg-secondary); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 99.9%; height: 100%; background: #10B981;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: var(--space-xs);">
+                                <span>Response Time</span>
+                                <span style="font-weight: 600; color: #10B981;">145ms</span>
+                            </div>
+                            <div
+                                style="height: 8px; background: var(--bg-secondary); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 85%; height: 100%; background: #10B981;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: var(--space-xs);">
+                                <span>Database Health</span>
+                                <span style="font-weight: 600; color: #10B981;">Excellent</span>
+                            </div>
+                            <div
+                                style="height: 8px; background: var(--bg-secondary); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 95%; height: 100%; background: #10B981;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="mb-md">Recent Activity</h3>
+                    <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+                        <div
+                            style="padding: var(--space-sm); background: var(--bg-secondary); border-radius: var(--radius-sm); font-size: var(--font-size-sm);">
+                            <span style="color: var(--text-muted);">2 min ago:</span> New user registered
+                        </div>
+                        <div
+                            style="padding: var(--space-sm); background: var(--bg-secondary); border-radius: var(--radius-sm); font-size: var(--font-size-sm);">
+                            <span style="color: var(--text-muted);">15 min ago:</span> 23 new mood entries
+                        </div>
+                        <div
+                            style="padding: var(--space-sm); background: var(--bg-secondary); border-radius: var(--radius-sm); font-size: var(--font-size-sm);">
+                            <span style="color: var(--text-muted);">1 hour ago:</span> System backup completed
+                        </div>
+                        <div
+                            style="padding: var(--space-sm); background: var(--bg-secondary); border-radius: var(--radius-sm); font-size: var(--font-size-sm);">
+                            <span style="color: var(--text-muted);">2 hours ago:</span> Database optimized
+                        </div>
+                        <div
+                            style="padding: var(--space-sm); background: var(--bg-secondary); border-radius: var(--radius-sm); font-size: var(--font-size-sm);">
+                            <span style="color: var(--text-muted);">3 hours ago:</span> 5 new users registered
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Management -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="mb-lg">Content Management</h2>
+
+            <div class="grid-3 gap-md">
+                <div class="card text-center">
+                    <div style="font-size: 3rem; margin-bottom: var(--space-md);">💬</div>
+                    <h3 class="mb-sm">Manage Quotes</h3>
+                    <p style="color: var(--text-muted); margin-bottom: var(--space-md);">
+                        Add or edit motivational quotes
+                    </p>
+                    <button class="btn btn-outline">Edit Quotes</button>
+                </div>
+
+                <div class="card text-center">
+                    <div style="font-size: 3rem; margin-bottom: var(--space-md);">🎨</div>
+                    <h3 class="mb-sm">Mood Settings</h3>
+                    <p style="color: var(--text-muted); margin-bottom: var(--space-md);">
+                        Customize mood colors and labels
+                    </p>
+                    <button class="btn btn-outline">Configure</button>
+                </div>
+
+                <div class="card text-center">
+                    <div style="font-size: 3rem; margin-bottom: var(--space-md);">📧</div>
+                    <h3 class="mb-sm">Notifications</h3>
+                    <p style="color: var(--text-muted); margin-bottom: var(--space-md);">
+                        Manage email notifications
+                    </p>
+                    <button class="btn btn-outline">Settings</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

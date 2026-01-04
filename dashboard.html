@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your emotional wellness dashboard - MoodCanvas">
+    <title>Dashboard - MoodCanvas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">MoodCanvas</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li><a href="history.html" class="nav-link">History</a></li>
+                <li><a href="trends.html" class="nav-link">Trends</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+                <li><a href="index.html" class="nav-link">Logout</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dashboard Header -->
+    <section class="section" style="background: var(--gradient-primary); padding: var(--space-xl) 0;">
+        <div class="container">
+            <h1 style="color: white; margin-bottom: var(--space-sm);">Your Wellness Dashboard</h1>
+            <p style="color: white; opacity: 0.95; font-size: var(--font-size-lg);">
+                Here's an overview of your emotional journey
+            </p>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="section" style="margin-top: calc(-1 * var(--space-xl));">
+        <div class="container">
+            <div class="card" style="background: white; text-align: center;">
+                <a href="emotion-entry.html" class="btn btn-primary btn-large">
+                    ✍️ Add Today's Entry
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Cards -->
+    <section class="section">
+        <div class="container">
+            <h2 class="mb-lg">Emotional Overview</h2>
+
+            <div class="dashboard-grid">
+                <!-- Weekly Overview -->
+                <div class="overview-card">
+                    <div class="overview-header">
+                        <h3 class="overview-title">This Week</h3>
+                        <span class="overview-period">Dec 29 - Jan 4</span>
+                    </div>
+
+                    <div class="mood-grid">
+                        <!-- Sample weekly mood data (7 days) -->
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-neutral);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-tired);"></div>
+                        <div class="mood-cell" style="background: var(--mood-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-extremely-happy);"></div>
+                    </div>
+
+                    <p style="color: var(--text-muted); font-size: var(--font-size-sm); margin-top: var(--space-md);">
+                        Most common mood: <strong style="color: var(--color-primary);">Calm</strong>
+                    </p>
+                </div>
+
+                <!-- Monthly Overview -->
+                <div class="overview-card">
+                    <div class="overview-header">
+                        <h3 class="overview-title">This Month</h3>
+                        <span class="overview-period">January 2026</span>
+                    </div>
+
+                    <div class="mood-grid">
+                        <!-- Sample monthly mood data (31 days) -->
+                        <div class="mood-cell" style="background: var(--mood-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-neutral);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-extremely-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-tired);"></div>
+                        <div class="mood-cell" style="background: var(--mood-neutral);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-sad);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-neutral);"></div>
+                        <div class="mood-cell" style="background: var(--mood-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-tired);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-neutral);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-stressed);"></div>
+                        <div class="mood-cell" style="background: var(--mood-tired);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-happy);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--mood-neutral);"></div>
+                        <div class="mood-cell" style="background: var(--mood-calm);"></div>
+                        <div class="mood-cell" style="background: var(--bg-secondary);"></div>
+                        <div class="mood-cell" style="background: var(--bg-secondary);"></div>
+                        <div class="mood-cell" style="background: var(--bg-secondary);"></div>
+                    </div>
+
+                    <p style="color: var(--text-muted); font-size: var(--font-size-sm); margin-top: var(--space-md);">
+                        Total entries: <strong style="color: var(--color-primary);">28 days</strong>
+                    </p>
+                </div>
+
+                <!-- Yearly Overview -->
+                <div class="overview-card">
+                    <div class="overview-header">
+                        <h3 class="overview-title">This Year</h3>
+                        <span class="overview-period">2026</span>
+                    </div>
+
+                    <div
+                        style="display: flex; flex-direction: column; gap: var(--space-sm); margin: var(--space-md) 0;">
+                        <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                            <div
+                                style="width: 20px; height: 20px; border-radius: 4px; background: var(--mood-extremely-happy);">
+                            </div>
+                            <span style="font-size: var(--font-size-sm);">Extremely Happy</span>
+                            <span style="margin-left: auto; font-weight: 600;">8%</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                            <div style="width: 20px; height: 20px; border-radius: 4px; background: var(--mood-happy);">
+                            </div>
+                            <span style="font-size: var(--font-size-sm);">Happy</span>
+                            <span style="margin-left: auto; font-weight: 600;">22%</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                            <div style="width: 20px; height: 20px; border-radius: 4px; background: var(--mood-calm);">
+                            </div>
+                            <span style="font-size: var(--font-size-sm);">Calm</span>
+                            <span style="margin-left: auto; font-weight: 600;">35%</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                            <div
+                                style="width: 20px; height: 20px; border-radius: 4px; background: var(--mood-neutral);">
+                            </div>
+                            <span style="font-size: var(--font-size-sm);">Neutral</span>
+                            <span style="margin-left: auto; font-weight: 600;">18%</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                            <div style="width: 20px; height: 20px; border-radius: 4px; background: var(--mood-tired);">
+                            </div>
+                            <span style="font-size: var(--font-size-sm);">Tired</span>
+                            <span style="margin-left: auto; font-weight: 600;">12%</span>
+                        </div>
+                    </div>
+
+                    <p style="color: var(--text-muted); font-size: var(--font-size-sm); margin-top: var(--space-md);">
+                        Most peaceful month: <strong style="color: var(--color-primary);">January</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Entries Timeline -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="mb-lg">Recent Entries</h2>
+
+            <div class="timeline">
+                <div class="timeline-item" style="border-left-color: var(--mood-extremely-happy);">
+                    <span class="timeline-date">Jan 4, 2026</span>
+                    <div class="timeline-mood" style="background: var(--mood-extremely-happy);"></div>
+                    <div class="timeline-content">
+                        <p class="timeline-text">
+                            Had a wonderful day! Spent quality time with family and felt really grateful for the little
+                            moments.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" style="border-left-color: var(--mood-happy);">
+                    <span class="timeline-date">Jan 3, 2026</span>
+                    <div class="timeline-mood" style="background: var(--mood-happy);"></div>
+                    <div class="timeline-content">
+                        <p class="timeline-text">
+                            Productive work session today. Feeling accomplished and energized.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" style="border-left-color: var(--mood-tired);">
+                    <span class="timeline-date">Jan 2, 2026</span>
+                    <div class="timeline-mood" style="background: var(--mood-tired);"></div>
+                    <div class="timeline-content">
+                        <p class="timeline-text">
+                            A bit tired today. Need to focus on rest and self-care this evening.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" style="border-left-color: var(--mood-calm);">
+                    <span class="timeline-date">Jan 1, 2026</span>
+                    <div class="timeline-mood" style="background: var(--mood-calm);"></div>
+                    <div class="timeline-content">
+                        <p class="timeline-text">
+                            New year, new beginnings. Feeling peaceful and hopeful about what's ahead.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" style="border-left-color: var(--mood-neutral);">
+                    <span class="timeline-date">Dec 31, 2025</span>
+                    <div class="timeline-mood" style="background: var(--mood-neutral);"></div>
+                    <div class="timeline-content">
+                        <p class="timeline-text">
+                            Reflecting on the year. Mixed emotions but overall feeling okay.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-lg">
+                <a href="history.html" class="btn btn-outline">View Full History</a>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to MoodCanvas - Access your emotional wellness dashboard">
+    <title>Login - MoodCanvas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">MoodCanvas</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="history.html" class="nav-link">History</a></li>
+                <li><a href="trends.html" class="nav-link">Trends</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+                <li><a href="index.html" class="nav-link">Logout</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="page-wrapper"
+        style="background: var(--gradient-calm); display: flex; align-items: center; justify-content: center; padding: var(--space-2xl) 0;">
+        <div class="container">
+            <div class="card fade-in" style="max-width: 480px; margin: 0 auto;">
+                <div class="text-center mb-lg">
+                    <h1 class="mb-sm">Welcome Back</h1>
+                    <p style="color: var(--text-muted);">We're glad to see you again. Let's check in on how you're
+                        feeling.</p>
+                </div>
+
+                <form>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" class="form-input" placeholder="your.email@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" id="password" class="form-input" placeholder="Enter your password"
+                            required>
+                        <span class="form-helper">Your password is kept secure and private.</span>
+                    </div>
+
+                    <div class="form-group" style="display: flex; align-items: center; gap: var(--space-xs);">
+                        <input type="checkbox" id="remember" style="width: auto;">
+                        <label for="remember" style="margin: 0; font-weight: normal; cursor: pointer;">Remember
+                            me</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large btn-block mt-md">
+                        Login to Your Account
+                    </button>
+
+                    <div class="text-center mt-md">
+                        <a href="#" style="color: var(--color-primary); font-size: var(--font-size-sm);">Forgot your
+                            password?</a>
+                    </div>
+                </form>
+
+                <div
+                    style="margin-top: var(--space-lg); padding-top: var(--space-lg); border-top: 1px solid var(--bg-secondary); text-align: center;">
+                    <p style="color: var(--text-muted); font-size: var(--font-size-sm);">
+                        Don't have an account?
+                        <a href="register.html" style="color: var(--color-primary); font-weight: 600;">Create one
+                            here</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Supportive Message -->
+            <div class="text-center mt-lg">
+                <p style="color: var(--text-secondary); font-style: italic; max-width: 500px; margin: 0 auto;">
+                    "Taking time to understand your emotions is an act of self-care."
+                </p>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
